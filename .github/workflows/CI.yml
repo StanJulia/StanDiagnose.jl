@@ -16,8 +16,7 @@ permissions:
   contents: read
 
 env:
-  CMDSTAN_VERSION: "2.37.0"
-  CMDSTAN: "/home/runner/cmdstan-2.37.0/"
+  CMDSTAN_VERSION: "2.40.0"   # the only place to change the CmdStan version
 
 jobs:
   test:
@@ -35,6 +34,9 @@ jobs:
           - x64
     steps:
       - uses: actions/checkout@v7
+
+      - name: Set CmdStan path
+        run: echo "CMDSTAN=/home/runner/cmdstan-${CMDSTAN_VERSION}/" >> "$GITHUB_ENV"
 
       - name: Cache CmdStan build
         id: cache-cmdstan

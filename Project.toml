@@ -1,7 +1,7 @@
 name = "StanDiagnose"
 uuid = "fb13fc95-9a72-5e81-90ef-432a29d7f4c2"
-authors = ["Rob J Goedman <goedman@mac.com>"]
 version = "4.6.1"
+authors = ["Rob J Goedman <goedman@mac.com>"]
 
 [deps]
 CSV = "336ed68f-0bac-5ca0-87d4-7b16caf5d00b"
@@ -19,6 +19,7 @@ Unicode = "4ec0a83e-493e-50e2-b9ac-8f72acf5a8f5"
 [compat]
 CSV = "0.10, 1"
 DataFrames = "1"
+DelimitedFiles = "1"
 DocStringExtensions = "0.9, 0.10"
 Reexport = "1"
 StanBase = "4"

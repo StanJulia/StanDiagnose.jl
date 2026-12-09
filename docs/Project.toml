@@ -2,8 +2,9 @@
 Documenter = "e30172f5-a6a5-5a46-863b-614d45cd2de4"
 StanDiagnose = "fb13fc95-9a72-5e81-90ef-432a29d7f4c2"
 
-[sources]
-StanDiagnose = {path = ".."}
+[sources.StanDiagnose]
+path = ".."
 
 [compat]
 Documenter = "1"
+StanDiagnose = "4"
